@@ -103,6 +103,14 @@ Sales_Analytics_Project/
 - [Project Documentation](Documentation/Project_Documentation.md)
 - [Dashboard Screenshot](Screenshots/Sales_Analytics_Dashboard.png)
 
+## Dataset
+
+The project uses three datasets created and managed in PostgreSQL.
+
+- [Sales Dataset](Dataset/Sales_Dataset.csv)
+- [Customer Dataset](Dataset/Customer_Dataset.csv)
+- [Products Dataset](Dataset/Products_Dataset.csv)
+
 ## How to Use
 
 1. Download the Power BI dashboard file.
