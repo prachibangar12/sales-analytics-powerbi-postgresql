@@ -97,6 +97,19 @@ Sales_Analytics_Project/
 - Business Intelligence
 - Analytical Thinking
 
+## Project Files
+
+- [Power BI Dashboard](Dashboard/SalesDashboard.pbix)
+- [Project Documentation](Documentation/Project_Documentation.md)
+- [Dashboard Screenshot](Screenshots/Sales_Analytics_Dashboard.png)
+
+## How to Use
+
+1. Download the Power BI dashboard file.
+2. Open it using Microsoft Power BI Desktop.
+3. Explore the dashboard using Region and Year filters.
+4. Analyze sales performance and business insights.
+
 ## Author
 
 **Prachi Bangar**
